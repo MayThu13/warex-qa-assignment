@@ -1,0 +1,25 @@
+{
+  "name": "selenium-ts-automation",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "ts-node node_modules/mocha/bin/mocha src/**/test.ts --timeout 15000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chromedriver": "^142.0.3",
+    "selenium-webdriver": "^4.38.0"
+  },
+  "devDependencies": {
+    "@types/chai": "^5.2.3",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.10.1",
+    "@types/selenium-webdriver": "^4.35.4",
+    "chai": "^6.2.1",
+    "mocha": "^11.7.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

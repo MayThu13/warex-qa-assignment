@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "es2020",             /* Specify ECMAScript target version */
+    "module": "commonjs",           /* Specify module code generation */
+    "rootDir": "./src",             /* Specify the root directory of source files */
+    "outDir": "./dist",             /* Specify the output directory for compiled code */
+    "strict": true,                 /* Enable all strict type-checking options */
+    "esModuleInterop": true,        /* Enables compatibility with CommonJS and ES modules */
+    "skipLibCheck": true,           /* Skip type checking of declaration files */
+    "forceConsistentCasingInFileNames": true, /* Disallow inconsistently-cased file names */
+    "resolveJsonModule": true       /* Include modules imported via JSON files */
+  },
+  "include": ["src/**/*.ts"],       /* Include all files in the src folder */
+  "exclude": ["node_modules"]       /* Exclude node_modules */
+}
